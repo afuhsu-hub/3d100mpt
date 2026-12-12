@@ -20,7 +20,7 @@
     }
     #map { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
     .glass {
-      background: rgba(9, 15, 28, 0.76);
+      background: rgba(9, 15, 28, 0.78);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -30,24 +30,45 @@
     .custom-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
     .custom-scroll::-webkit-scrollbar-track { background: transparent; }
     .custom-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.24); border-radius: 999px; }
-    input[type="range"] { -webkit-appearance: none; appearance: none; height: 5px; border-radius: 999px; background: rgba(255,255,255,0.22); outline: none; }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none; appearance: none; width: 15px; height: 15px; border-radius: 50%;
-      background: #38bdf8; border: 2px solid #fff; cursor: pointer; box-shadow: 0 0 10px rgba(56,189,248,0.8);
-    }
     .floating-modal { transition: opacity 0.22s ease, transform 0.22s ease; }
     .floating-modal.is-hidden { opacity: 0; pointer-events: none; transform: translateY(-8px) scale(0.98); }
-    .maplibregl-ctrl-bottom-right { bottom: 64px !important; right: 12px !important; }
-    .maplibregl-ctrl-group {
-      background: rgba(9, 15, 28, 0.78) !important;
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255,255,255,0.18) !important;
-      border-radius: 12px !important;
-      overflow: hidden;
+
+    /* Enlarged Bottom-Right MapLibre Controls + Drag Bearing Hint */
+    .maplibregl-ctrl-bottom-right {
+      bottom: 42px !important;
+      right: 14px !important;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
     }
-    .maplibregl-ctrl-group button { color: #f8fafc !important; filter: invert(1) hue-rotate(180deg); }
+    .maplibregl-ctrl-group {
+      background: rgba(9, 15, 28, 0.84) !important;
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.22) !important;
+      border-radius: 14px !important;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.5) !important;
+    }
+    .maplibregl-ctrl-group button {
+      width: 42px !important;
+      height: 42px !important;
+      color: #f8fafc !important;
+      filter: invert(1) hue-rotate(180deg);
+      transition: background-color 0.15s ease;
+    }
+    .maplibregl-ctrl-group button + button {
+      border-top: 1px solid rgba(0,0,0,0.2) !important;
+    }
+    .maplibregl-ctrl-group button.maplibregl-ctrl-compass {
+      cursor: grab !important;
+    }
+    .maplibregl-ctrl-group button.maplibregl-ctrl-compass:active {
+      cursor: grabbing !important;
+    }
     .maplibregl-ctrl-attrib { background: rgba(9,15,28,0.6) !important; color: #cbd5e1 !important; font-size: 10px !important; }
     .maplibregl-ctrl-attrib a { color: #7dd3fc !important; }
+
     .summit-pin {
       display: flex; flex-direction: column; align-items: center; pointer-events: none;
       transform: translateY(-12px);
@@ -132,7 +153,7 @@
     <!-- Peak Mode Triggers (Hidden in Overview) -->
     <button id="trigger-audio" class="hidden glass rounded-full px-3 py-1.5 text-xs font-medium text-amber-200 hover:bg-white/15 items-center gap-1.5 transition">
       <i data-lucide="volume-2" class="w-3.5 h-3.5 text-amber-300"></i>
-      <span id="audio-btn-label">語音導覽</span>
+      <span id="audio-btn-label">山的故事</span>
     </button>
     <button id="trigger-weather" class="hidden glass rounded-full px-3 py-1.5 text-xs font-medium text-slate-100 hover:bg-white/15 items-center gap-1.5 transition">
       <i data-lucide="cloud-sun" class="w-3.5 h-3.5 text-sky-300"></i>
@@ -142,9 +163,11 @@
       <i data-lucide="mountain" class="w-3.5 h-3.5 text-emerald-300"></i>
       <span>山岳與步程</span>
     </button>
-    <button id="trigger-env" class="hidden glass rounded-full px-3 py-1.5 text-xs font-medium text-slate-100 hover:bg-white/15 items-center gap-1.5 transition">
-      <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 text-indigo-300"></i>
-      <span>天色氛圍</span>
+
+    <!-- Always Available: Help / UI Guide -->
+    <button id="trigger-help" class="glass rounded-full px-3 py-1.5 text-xs font-medium text-slate-100 hover:bg-white/15 flex items-center gap-1.5 transition">
+      <i data-lucide="help-circle" class="w-3.5 h-3.5 text-sky-300"></i>
+      <span>操作說明</span>
     </button>
   </nav>
 
@@ -241,43 +264,45 @@
     </div>
   </section>
 
-  <!-- Floating Modal: Sky & Terrain Atmosphere -->
-  <section id="modal-env" class="floating-modal is-hidden fixed top-14 right-3 w-[calc(100vw-24px)] sm:w-80 z-30 glass rounded-2xl p-4 space-y-3">
-    <div class="flex items-center justify-between border-b border-white/10 pb-2">
-      <div class="text-sm font-bold text-white flex items-center gap-2"><i data-lucide="sliders-horizontal" class="w-4 h-4 text-indigo-300"></i> 天候與地形立體感</div>
-      <button data-close="modal-env" class="close-modal p-1 rounded-lg hover:bg-white/15 text-slate-300"><i data-lucide="x" class="w-4 h-4"></i></button>
-    </div>
-    <div class="grid grid-cols-2 gap-1.5 text-xs">
-      <button data-weather="auto" class="weather-btn py-1.5 px-2.5 rounded-xl bg-sky-500/30 border border-sky-400/50 text-sky-200 font-medium transition">即時預報</button>
-      <button data-weather="clear" class="weather-btn py-1.5 px-2.5 rounded-xl glass-light text-slate-300 hover:bg-white/15 transition">晴朗無雲</button>
-      <button data-weather="cloudy" class="weather-btn py-1.5 px-2.5 rounded-xl glass-light text-slate-300 hover:bg-white/15 transition">多雲陰天</button>
-      <button data-weather="rain" class="weather-btn py-1.5 px-2.5 rounded-xl glass-light text-slate-300 hover:bg-white/15 transition">山區降雨</button>
-    </div>
-    <div class="space-y-1.5 pt-1">
-      <div class="flex justify-between text-[11px] text-slate-300">
-        <span>3D 地形誇張倍率</span>
-        <span id="exag-val" class="text-sky-300 font-semibold">1.6x</span>
+  <!-- Floating Modal: UI Operation Guide -->
+  <section id="modal-help" class="floating-modal is-hidden fixed top-14 right-3 w-[calc(100vw-24px)] sm:w-96 max-h-[76vh] z-30 glass rounded-2xl flex flex-col overflow-hidden">
+    <div class="flex items-center justify-between px-4 py-3 border-b border-white/10 shrink-0">
+      <div class="text-sm font-bold text-white flex items-center gap-2">
+        <i data-lucide="help-circle" class="w-4 h-4 text-sky-300"></i> 100MPT 操作說明
       </div>
-      <input id="exag-slider" type="range" min="1.0" max="2.5" step="0.1" value="1.6" class="w-full" />
+      <button data-close="modal-help" class="close-modal p-1 rounded-lg hover:bg-white/15 text-slate-300"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+    <div class="overflow-y-auto custom-scroll p-3.5 space-y-2.5 text-xs text-slate-200">
+      <div class="rounded-xl bg-white/5 border border-white/10 p-2.5 space-y-1">
+        <div class="text-[11px] font-bold text-sky-300">1. 3D 地形與視角控制</div>
+        <p class="leading-relaxed text-slate-300">• <b>滑鼠左鍵拖曳</b>：平移地圖位置。<br>• <b>滑鼠右鍵拖曳</b>（或按住 <code class="px-1 rounded bg-white/10">Ctrl</code> + 左鍵）：自由傾斜 3D 仰角與旋轉山脈方位。<br>• <b>滾輪</b>：縮放地形遠近。<br>• <b>右下角指北針</b>：按住左鍵拖拉指北針圖示可旋轉 3D 視角與俯仰角；輕點一下可重設為正北朝上。</p>
+      </div>
+      <div class="rounded-xl bg-white/5 border border-white/10 p-2.5 space-y-1">
+        <div class="text-[11px] font-bold text-emerald-300">2. 圖層切換與登山步道網</div>
+        <p class="leading-relaxed text-slate-300">• 左上方可切換 <b>衛星</b>（高解析實景）與 <b>地形</b>（等高線地形圖）雙圖層。<br>• 點擊 <b>步道網</b> 可開關 OpenStreetMap Waymarked Trails 全臺實景山徑網。</p>
+      </div>
+      <div class="rounded-xl bg-white/5 border border-white/10 p-2.5 space-y-1">
+        <div class="text-[11px] font-bold text-amber-300">3. 探索 100 座小百岳</div>
+        <p class="leading-relaxed text-slate-300">• 點擊地圖上任一發光山岳圓點，或透過左上角 <b>搜尋欄</b>（輸入山名或編號如 <code class="px-1 rounded bg-white/10">001</code>）、<b>區域快選</b>、右上角 <b>週末推薦／主題篩選</b>，即可飛入該座山的 3D 實景。</p>
+      </div>
+      <div class="rounded-xl bg-white/5 border border-white/10 p-2.5 space-y-1">
+        <div class="text-[11px] font-bold text-purple-300">4. 單座山岳導覽與步程情報</div>
+        <p class="leading-relaxed text-slate-300">• 進入山岳後將<b>自動播放</b>該座山的專屬語音導覽，可隨時點擊右上角「停止導覽」靜音。<br>• 點開 <b>山岳與步程</b> 可閱讀步程情報並對照地圖上標示的 OSM 登山路徑；點開 <b>氣象預報</b> 可查看即時逐時預報。</p>
+      </div>
     </div>
   </section>
 
-  <!-- Bottom Minimal Bar (Overview Hint OR Peak 24H Scrubber) -->
-  <footer class="fixed bottom-3 left-3 right-3 z-20 flex justify-center pointer-events-none">
-    <div id="overview-hint" class="glass rounded-full px-4 py-2 text-xs text-slate-200 pointer-events-auto flex items-center gap-2">
+  <!-- Bottom-Right Compass Drag Hint Pill (sits right beside/above enlarged MapLibre controls) -->
+  <div class="fixed bottom-4 right-16 z-20 pointer-events-none hidden sm:flex items-center gap-1.5 glass rounded-full px-3 py-1.5 text-[11px] text-slate-200">
+    <i data-lucide="compass" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+    <span>按住右側指北針<b>左鍵拖拉</b>旋轉山脈角度 · 輕點重設朝北</span>
+  </div>
+
+  <!-- Bottom Minimal Bar (Overview Hint) -->
+  <footer class="fixed bottom-3 left-3 z-20 pointer-events-none">
+    <div id="overview-hint" class="glass rounded-full px-3.5 py-1.5 text-xs text-slate-200 pointer-events-auto flex items-center gap-2">
       <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span>右鍵拖曳可傾斜 3D 地形視角 · 點擊任一小百岳進入 3D 實景與自動語音導覽</span>
-    </div>
-    <div id="peak-time-bar" class="hidden glass rounded-full px-3.5 py-2 w-full max-w-2xl pointer-events-auto items-center gap-2.5">
-      <button id="btn-play-time" class="w-7 h-7 rounded-full bg-sky-500/25 border border-sky-400/40 hover:bg-sky-500/40 text-sky-200 flex items-center justify-center shrink-0 transition"><i data-lucide="play" class="w-3.5 h-3.5"></i></button>
-      <span id="time-display" class="text-xs font-bold text-amber-300 tabular-nums w-11 shrink-0">14:30</span>
-      <input id="time-slider" type="range" min="0" max="1439" step="15" value="870" class="flex-1 min-w-[90px]" />
-      <div class="flex items-center gap-1 shrink-0">
-        <button data-time="330" class="time-preset px-2 py-1 rounded-full text-[11px] hover:bg-white/15 text-slate-200 transition">清晨</button>
-        <button data-time="720" class="time-preset px-2 py-1 rounded-full text-[11px] hover:bg-white/15 text-slate-200 transition">正午</button>
-        <button data-time="1050" class="time-preset px-2 py-1 rounded-full text-[11px] hover:bg-white/15 text-slate-200 transition">黃昏</button>
-        <button data-time="1320" class="time-preset px-2 py-1 rounded-full text-[11px] hover:bg-white/15 text-indigo-200 bg-indigo-500/25 border border-indigo-400/40 transition">星空</button>
-      </div>
+      <span>右鍵拖曳看 3D 山勢 · 點擊山岳圓點飛入實景與自動導覽</span>
     </div>
   </footer>
 
@@ -309,10 +334,6 @@
         themeFilter: null,
         basemap: 'satellite',
         showTrailsOverlay: true,
-        terrainExaggeration: 1.6,
-        minutesOfDay: 870,
-        playingTime: false,
-        weatherMode: 'auto',
         speaking: false,
         audioSessionId: 0,
         _audioEl: null,
@@ -386,7 +407,7 @@
               attribution: 'Waymarked Trails / OSM'
             }
           },
-          terrain: { source: 'terrain-dem', exaggeration: state.terrainExaggeration },
+          terrain: { source: 'terrain-dem', exaggeration: 1.6 },
           sky: {
             'sky-color': '#1e3a8a',
             'sky-horizon-blend': 0.5,
@@ -403,7 +424,15 @@
         }
       });
 
-      map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
+      const navCtrl = new maplibregl.NavigationControl({ visualizePitch: true });
+      map.addControl(navCtrl, 'bottom-right');
+
+      // Enhance compass tooltip for drag-to-rotate discovery
+      const compassBtn = document.querySelector('.maplibregl-ctrl-compass');
+      if (compassBtn) {
+        compassBtn.title = '按住左鍵拖拉可旋轉 3D 視角與仰角；輕點重設為正北朝上';
+        compassBtn.setAttribute('aria-label', '按住左鍵拖拉旋轉視角或點擊重設朝北');
+      }
 
       let summitMarker = null;
       const tooltip = document.getElementById('peak-tooltip');
@@ -412,7 +441,6 @@
         map.addSource('peaks-source', { type: 'geojson', data: buildPeaksGeoJSON() });
         map.addSource('peak-trails-source', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
 
-        // Highlighted OSM hiking trails for selected peak
         map.addLayer({
           id: 'peak-trails-casing',
           type: 'line',
@@ -432,7 +460,6 @@
           }
         });
 
-        // 100 Peaks Markers
         map.addLayer({
           id: 'peaks-glow',
           type: 'circle',
@@ -521,14 +548,13 @@
           : 'px-2.5 py-1 rounded-full text-slate-400 hover:bg-white/10 transition flex items-center gap-1';
       });
 
-      // --- Peak OSM Hiking Trail Loader (Static trails_geo.json -> Overpass API fallback) ---
+      // --- Peak OSM Hiking Trail Loader ---
       async function loadPeakTrails(peak) {
         const statusEl = document.getElementById('ms-trail-status');
         const emptyFC = { type: 'FeatureCollection', features: [] };
         if (map.getSource('peak-trails-source')) map.getSource('peak-trails-source').setData(emptyFC);
         statusEl.textContent = '載入 OSM 登山路線中...';
 
-        // 1) Try pre-cached static data/trails_geo.json once
         if (state.trailsGeoCache === null) {
           try {
             const r = await fetch('./data/trails_geo.json');
@@ -544,7 +570,6 @@
           return;
         }
 
-        // 2) Memory cache
         if (state.osmTrailCache[peak.code]) {
           const fc = state.osmTrailCache[peak.code];
           if (state.currentPeak?.code === peak.code && map.getSource('peak-trails-source')) {
@@ -554,7 +579,6 @@
           return;
         }
 
-        // 3) Live browser Overpass API query
         try {
           const q = `[out:json][timeout:18];(way["highway"~"^(path|footway|track|steps)$"](around:2000,${peak.lat},${peak.lon});relation["route"="hiking"](around:2500,${peak.lat},${peak.lon}););out body;>;out skel qt;`;
           const res = await fetch('https://overpass-api.de/api/interpreter', {
@@ -608,7 +632,7 @@
         if ('speechSynthesis' in window) window.speechSynthesis.cancel();
         state.speaking = false;
         const lbl = document.getElementById('audio-btn-label');
-        if (lbl) lbl.textContent = '語音導覽';
+        if (lbl) lbl.textContent = '山的故事';
       }
 
       function playPeakAudio(peak) {
@@ -674,13 +698,11 @@
         document.getElementById('region-bar').classList.remove('hidden');
 
         ['trigger-weekend', 'trigger-themes'].forEach((id) => document.getElementById(id).classList.remove('hidden'));
-        ['trigger-audio', 'trigger-weather', 'trigger-story', 'trigger-env'].forEach((id) => {
+        ['trigger-audio', 'trigger-weather', 'trigger-story'].forEach((id) => {
           document.getElementById(id).classList.add('hidden');
           document.getElementById(id).classList.remove('flex');
         });
         document.getElementById('overview-hint').classList.remove('hidden');
-        document.getElementById('peak-time-bar').classList.add('hidden');
-        document.getElementById('peak-time-bar').classList.remove('flex');
 
         zoomToRegion(state.regionFilter);
       }
@@ -704,13 +726,11 @@
         document.getElementById('ph-elev').textContent = `${peak.elevation_m}m`;
 
         ['trigger-weekend', 'trigger-themes'].forEach((id) => document.getElementById(id).classList.add('hidden'));
-        ['trigger-audio', 'trigger-weather', 'trigger-story', 'trigger-env'].forEach((id) => {
+        ['trigger-audio', 'trigger-weather', 'trigger-story'].forEach((id) => {
           document.getElementById(id).classList.remove('hidden');
           document.getElementById(id).classList.add('flex');
         });
         document.getElementById('overview-hint').classList.add('hidden');
-        document.getElementById('peak-time-bar').classList.remove('hidden');
-        document.getElementById('peak-time-bar').classList.add('flex');
 
         // Fill Story & Trail Modal
         document.getElementById('ms-title').textContent = `${peak.code} ${peak.name} (${peak.name_en})`;
@@ -746,7 +766,6 @@
 
         loadPeakTrails(peak);
         loadPeakWeather(peak);
-        updatePeakEnvironment();
         playPeakAudio(peak);
       }
 
@@ -844,35 +863,6 @@
         searchResults.classList.remove('hidden');
       });
 
-      // --- Sky & Weather Atmosphere ---
-      function updatePeakEnvironment() {
-        if (!map.isStyleLoaded()) return;
-        const m = state.minutesOfDay;
-        const isNight = m < 300 || m > 1140;
-        const isGolden = (m >= 300 && m <= 420) || (m >= 1020 && m <= 1140);
-        const isRain = state.weatherMode === 'rain' || (state.weatherMode === 'auto' && state.liveWeather.precipitation > 0);
-        const isCloudy = state.weatherMode === 'cloudy' || (state.weatherMode === 'auto' && state.liveWeather.cloudCover > 60);
-
-        let skyColor = '#1e40af', horizonColor = '#93c5fd', fogColor = '#cbd5e1';
-        if (isNight) {
-          skyColor = '#020617'; horizonColor = '#0f172a'; fogColor = '#0f172a';
-        } else if (isGolden) {
-          skyColor = '#1e293b'; horizonColor = '#fb923c'; fogColor = '#fdba74';
-        } else if (isRain) {
-          skyColor = '#334155'; horizonColor = '#64748b'; fogColor = '#64748b';
-        } else if (isCloudy) {
-          skyColor = '#475569'; horizonColor = '#94a3b8'; fogColor = '#cbd5e1';
-        }
-        map.setSky({
-          'sky-color': skyColor,
-          'sky-horizon-blend': 0.5,
-          'horizon-color': horizonColor,
-          'horizon-fog-blend': 0.45,
-          'fog-color': fogColor,
-          'fog-ground-blend': 0.25
-        });
-      }
-
       function degToCompass(d) { return ['北', '東北', '東', '東南', '南', '西南', '西', '西北'][Math.round(d / 45) % 8]; }
 
       async function loadPeakWeather(peak) {
@@ -902,11 +892,10 @@
         document.getElementById('hud-temp').textContent = `${state.liveWeather.temp.toFixed(1)}°C`;
         document.getElementById('hud-rain').textContent = `${state.liveWeather.rainProb}%`;
         document.getElementById('hud-wind').textContent = `${degToCompass(state.liveWeather.windDir)} ${state.liveWeather.windSpeed.toFixed(0)}km/h`;
-        updatePeakEnvironment();
       }
 
       // --- Modals & Controls ---
-      const modalIds = ['modal-weekend', 'modal-themes', 'modal-weather', 'modal-story', 'modal-env'];
+      const modalIds = ['modal-weekend', 'modal-themes', 'modal-weather', 'modal-story', 'modal-help'];
       function closeAllModals() {
         modalIds.forEach((id) => document.getElementById(id).classList.add('is-hidden'));
         state.activeModal = null;
@@ -920,41 +909,9 @@
       document.getElementById('trigger-themes').addEventListener('click', () => toggleModal('modal-themes'));
       document.getElementById('trigger-weather').addEventListener('click', () => toggleModal('modal-weather'));
       document.getElementById('trigger-story').addEventListener('click', () => toggleModal('modal-story'));
-      document.getElementById('trigger-env').addEventListener('click', () => toggleModal('modal-env'));
+      document.getElementById('trigger-help').addEventListener('click', () => toggleModal('modal-help'));
       document.querySelectorAll('.close-modal').forEach((b) => b.addEventListener('click', closeAllModals));
       document.getElementById('btn-back-taiwan').addEventListener('click', enterOverviewMode);
-
-      const timeSlider = document.getElementById('time-slider');
-      const timeDisplay = document.getElementById('time-display');
-      function setTimeMinutes(m) {
-        state.minutesOfDay = ((m % 1440) + 1440) % 1440;
-        timeSlider.value = state.minutesOfDay;
-        timeDisplay.textContent = `${String(Math.floor(state.minutesOfDay / 60)).padStart(2, '0')}:${String(Math.floor(state.minutesOfDay % 60)).padStart(2, '0')}`;
-        updatePeakEnvironment();
-      }
-      timeSlider.addEventListener('input', (e) => { state.playingTime = false; setTimeMinutes(Number(e.target.value)); });
-      document.querySelectorAll('.time-preset').forEach((b) => b.addEventListener('click', () => { state.playingTime = false; setTimeMinutes(Number(b.dataset.time)); }));
-      document.getElementById('btn-play-time').addEventListener('click', () => { state.playingTime = !state.playingTime; });
-
-      document.querySelectorAll('.weather-btn').forEach((b) => b.addEventListener('click', () => {
-        state.weatherMode = b.dataset.weather;
-        document.querySelectorAll('.weather-btn').forEach((x) => {
-          x.className = x === b
-            ? 'weather-btn py-1.5 px-2.5 rounded-xl bg-sky-500/30 border border-sky-400/50 text-sky-200 font-medium transition'
-            : 'weather-btn py-1.5 px-2.5 rounded-xl glass-light text-slate-300 hover:bg-white/15 transition';
-        });
-        updatePeakEnvironment();
-      }));
-
-      document.getElementById('exag-slider').addEventListener('input', (e) => {
-        state.terrainExaggeration = Number(e.target.value);
-        document.getElementById('exag-val').textContent = `${state.terrainExaggeration.toFixed(1)}x`;
-        map.setTerrain({ source: 'terrain-dem', exaggeration: state.terrainExaggeration });
-      });
-
-      setInterval(() => {
-        if (state.mode === 'peak' && state.playingTime) setTimeMinutes(state.minutesOfDay + 15);
-      }, 350);
 
       if (window.lucide) window.lucide.createIcons();
     })();
