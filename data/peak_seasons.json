@@ -1,0 +1,965 @@
+[
+  {
+    "month_start": 1,
+    "month_end": 3,
+    "flora_type": "櫻花/梅花",
+    "render_preset": "cherry_maple",
+    "description": "1-3月楓紅櫻花楓紅櫻花",
+    "season_id": "SN-001",
+    "peak_id": "100MPT-001"
+  },
+  {
+    "month_start": 4,
+    "month_end": 5,
+    "flora_type": "櫻花/梅花",
+    "render_preset": "cherry_maple",
+    "description": "4-5月蝴蝶花廊滿滿綠意春色無邊蝴蝶花廊滿滿綠意春色無邊",
+    "season_id": "SN-002",
+    "peak_id": "100MPT-001"
+  },
+  {
+    "month_start": 4,
+    "month_end": 10,
+    "flora_type": "秋芒",
+    "render_preset": "silver_grass",
+    "description": "4-10月蝶飛鳥鳴蝶飛鳥鳴",
+    "season_id": "SN-003",
+    "peak_id": "100MPT-001"
+  },
+  {
+    "month_start": 11,
+    "month_end": 12,
+    "flora_type": "秋芒",
+    "render_preset": "silver_grass",
+    "description": "11-12月秋芒似海秋芒似海",
+    "season_id": "SN-004",
+    "peak_id": "100MPT-001"
+  },
+  {
+    "month_start": 12,
+    "month_end": 4,
+    "flora_type": "櫻花/梅花",
+    "render_preset": "cherry_maple",
+    "description": "12~4月）、杜鵑（3~7月）、菅芒（10~11月））、杜鵑（3~7月）、菅芒（10~11月）",
+    "season_id": "SN-005",
+    "peak_id": "100MPT-002"
+  },
+  {
+    "month_start": 12,
+    "month_end": 3,
+    "flora_type": "霧淞/賞雪",
+    "render_preset": "silver_grass",
+    "description": "12~3月",
+    "season_id": "SN-006",
+    "peak_id": "100MPT-002"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "登大武崙砲台，既能眺望山海，兼賞古蹟，可說是一舉數得，秋冬之際為賞鳥勝地，尤其是賞鷹。建議秋天前往，視界清楚，北海特有的碧海藍天不可錯過。",
+    "season_id": "SN-007",
+    "peak_id": "100MPT-003"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "龍崗步道全長約2公里，具有自然、觀景、健行、賞蝶等多種休憩功能，夏季是賞螢的最佳地點，可俯瞰基隆嶼及八斗子漁港全貌，景色宜人。",
+    "season_id": "SN-008",
+    "peak_id": "100MPT-004"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "觀音山視野極佳，可俯瞰台灣海峽、淡水河、關渡生態平原，能見度極佳時可望見聖稜線、南湖群峰等。每年春秋兩季赤腹鷹及灰面鵟鷹過境是賞鷹時機，6、7月間盛產綠竹筍。惟冬季多雨，季風強襲，也別有一番風味。",
+    "season_id": "SN-009",
+    "peak_id": "100MPT-005"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "基隆山位於山海之交界，位置絕佳，視野遼闊，360度的環繞展望，可眺望八斗子、瑞濱的鋸齒狀海景及山下的九份、金瓜石聚落。最佳登臨季節以春秋為宜，尤其是春天登基隆山杜鵑花色繽紛。",
+    "season_id": "SN-010",
+    "peak_id": "100MPT-006"
+  },
+  {
+    "month_start": 1,
+    "month_end": 6,
+    "flora_type": "櫻花/梅花",
+    "render_preset": "cherry_maple",
+    "description": "1至6月",
+    "season_id": "SN-011",
+    "peak_id": "100MPT-007"
+  },
+  {
+    "month_start": 2,
+    "month_end": 4,
+    "flora_type": "櫻花/梅花",
+    "render_preset": "cherry_maple",
+    "description": "2至4月山櫻花綻放山櫻花綻放",
+    "season_id": "SN-012",
+    "peak_id": "100MPT-007"
+  },
+  {
+    "month_start": 7,
+    "month_end": 11,
+    "flora_type": "杜鵑花",
+    "render_preset": "spring_green",
+    "description": "7至11月紫薇紫薇",
+    "season_id": "SN-013",
+    "peak_id": "100MPT-007"
+  },
+  {
+    "month_start": 10,
+    "month_end": 12,
+    "flora_type": "秋芒",
+    "render_preset": "silver_grass",
+    "description": "大崙頭山是內湖區最高的山脈，登高望遠視野遼闊，密林蓊鬱，青青翠翠有濃密樹林可遮蔭，春夏秋冬都適合走的親山步道，秋芒迎風搖曳，也是觀看大冠鷲最佳位置。",
+    "season_id": "SN-014",
+    "peak_id": "100MPT-008"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "劍潭山步道沿途可以欣賞圓山飯店、河濱公園景致，更可遠眺臺北市區，欣賞飛機起降、飽覽基隆河沿岸風光、圓山風景區夜景。全年皆適合攀登。",
+    "season_id": "SN-015",
+    "peak_id": "100MPT-009"
+  },
+  {
+    "month_start": 10,
+    "month_end": 12,
+    "flora_type": "秋芒",
+    "render_preset": "silver_grass",
+    "description": "由瞭望台遠望平溪方向，稜線步道有如萬里長城一般呈現於眼前。秋芒、雲海、夜景、夕照、晨光、山海景觀，秋冬健行舒適愜意。",
+    "season_id": "SN-016",
+    "peak_id": "100MPT-010"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "山頂360度的無敵展望，春櫻、秋芒和柳杉林，7、8月還可能看見稀有珍貴的艷紅鹿子百合，附近還有瀑布和古道。",
+    "season_id": "SN-017",
+    "peak_id": "100MPT-011"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "汐止熱門步道，可欣賞汐止、南港、內湖街景，以及台北101大樓，亦可遠觀基隆山、七星、大屯、觀音等名山，天氣好時可望至基隆嶼。花草扶疏，依季節變換嬌艷花朵接力綻放。",
+    "season_id": "SN-018",
+    "peak_id": "100MPT-012"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "稜線上眺望台北市景及四週群山，夜幕低垂時，還可俯瞰大台北和桃園地區的景色。清晨及黃昏皆有山友絡繹於山徑間。",
+    "season_id": "SN-019",
+    "peak_id": "100MPT-013"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "土庫岳登高望遠、百年古道、槍孔宅及望高寮的歷史風情細細品味，每年4月下旬到5月上旬是更寮古道百合花盛開，螢火蟲求偶繁殖季節。",
+    "season_id": "SN-020",
+    "peak_id": "100MPT-014"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "四季皆宜，春秋氣候涼爽最適合長距離稜線健行；春末夏初有機會欣賞油桐花與山林綠意，清晨與黃昏更是觀賞大台北及桃園市區夕照與夜景的熱門時段。",
+    "season_id": "SN-021",
+    "peak_id": "100MPT-015"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "南山福德宮昆蟲種類繁多，是夜間觀察昆蟲生態的好地點，也是大台北地區觀看夜景的著名旅遊勝地，2月可賞櫻，5月觀賞油桐花。",
+    "season_id": "SN-022",
+    "peak_id": "100MPT-016"
+  },
+  {
+    "month_start": 2,
+    "month_end": 3,
+    "flora_type": "櫻花/梅花",
+    "render_preset": "cherry_maple",
+    "description": "2~3月可欣賞山櫻花可欣賞山櫻花",
+    "season_id": "SN-023",
+    "peak_id": "100MPT-017"
+  },
+  {
+    "month_start": 4,
+    "month_end": 5,
+    "flora_type": "油桐花",
+    "render_preset": "spring_green",
+    "description": "4~5月間間",
+    "season_id": "SN-024",
+    "peak_id": "100MPT-018"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "三峽鳶山是觀賞大台北地區晨昏美景的最佳地點，生態豐富，尤其春夏交替正是螢火蟲繁殖的高峰期，鳶山步道為觀賞五月雪的熱門景點。",
+    "season_id": "SN-025",
+    "peak_id": "100MPT-019"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "四季皆宜，3、4月間可賞金毛杜鵑紅映山頭，5月賞桐花，夏季綠樹遮蔭，深秋芒花搖曳，新店當藥夢幻綻放，隆冬雲霧繚繞、山櫻緋紅。",
+    "season_id": "SN-026",
+    "peak_id": "100MPT-020"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "金面山峰頂巨岩疊錯，氣勢雄峻，山頂視野極佳，可俯瞰大溪、龍潭，山林美景盡收眼底，是處值得登高俯瞰的好地方，尤其是桐花盛開時，緩步健行其間，可讓人體會到花落繽紛的意境之美。",
+    "season_id": "SN-027",
+    "peak_id": "100MPT-021"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "東眼山擁有數百公頃的柳杉林，山頂旁瞭望台，天氣晴朗時，桃園、三峽、觀音山、林口台地、淡水河、七星山系及大台北地區盡收眼底；是一條全年皆適宜的登山健行路線，可森林浴、觀景、賞鳥、生態與地質觀察。",
+    "season_id": "SN-028",
+    "peak_id": "100MPT-022"
+  },
+  {
+    "month_start": 6,
+    "month_end": 8,
+    "flora_type": "楓紅",
+    "render_preset": "cherry_maple",
+    "description": "6-8月可見開花的白鶴蘭可見開花的白鶴蘭",
+    "season_id": "SN-029",
+    "peak_id": "100MPT-023"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "石門山又名小竹坑山，因位處石門水庫西側而得此名，山頂視野遼闊，天氣晴朗時可看到台北的101大樓。步道平緩坡度不大，兩側林木蓊鬱，可接小粗坑古道。4、5月可賞油桐花、夏天可賞相思樹。",
+    "season_id": "SN-030",
+    "peak_id": "100MPT-024"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "四季皆宜，秋冬與初春氣候涼爽、能見度高，最適合登頂眺望群山與石門水庫；春末夏初山林翠綠且有機會欣賞油桐花，夏季建議清晨起登以避開正午酷熱。",
+    "season_id": "SN-031",
+    "peak_id": "100MPT-025"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "十八尖山是新竹市區內最大的郊山森林公園，近年來新竹市政府極力將十八尖山營造為北台灣第二個陽明山，每年3月份都舉辦為期一個月的「賞花月」。全年都適合攀登健行。",
+    "season_id": "SN-032",
+    "peak_id": "100MPT-026"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "飛鳳山展望良好，第一涼亭可俯瞰芎林地區，觀日亭向東北方眺望，甚至可以看見台北101大樓。全年均適合攀登。",
+    "season_id": "SN-033",
+    "peak_id": "100MPT-027"
+  },
+  {
+    "month_start": 11,
+    "month_end": 12,
+    "flora_type": "楓紅",
+    "render_preset": "cherry_maple",
+    "description": "李棟山步道沿線是觀察昆蟲的好地點，秋、冬季可賞台灣紅榨楓。",
+    "season_id": "SN-034",
+    "peak_id": "100MPT-028"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "獅頭山是著名的寺廟聖地。步道旁望月亭可遠眺中港溪流域及南庄一帶的景色，每年四、五月間是賞桐花旺季。",
+    "season_id": "SN-035",
+    "peak_id": "100MPT-029"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "五指山山頂視野展望極佳，可遠眺峨眉、北埔、竹東、新竹、竹北。山上常可見到雲海洶湧翻騰的景觀，每年5月上中旬拇指峰賞油桐花，4月下旬至5月初，是欣賞螢火蟲生態的好去處。",
+    "season_id": "SN-036",
+    "peak_id": "100MPT-030"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "鵝公髻山是賽夏族人心目中的聖山，步道開闊處可見五指山，沿途可見筆直的柳杉，全年皆適宜攀登。",
+    "season_id": "SN-037",
+    "peak_id": "100MPT-031"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "向天湖是著名的原住民部落，是賽夏族矮靈祭的祭場，山頂可向東北遠眺鵝公髻山。山區林相優美，遍植柳杉林，是極佳的避暑森林浴場。全年皆適宜攀登。",
+    "season_id": "SN-038",
+    "peak_id": "100MPT-032"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "仙山步道多巨石、岩壁等地形。山頂視野極佳，可眺望「神仙縱走」綿延的山峰及獅潭鄉溪谷。全年皆適宜攀登。",
+    "season_id": "SN-039",
+    "peak_id": "100MPT-033"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "加里山山勢雄峻挺拔，堪稱苗栗地區第一中級名山，舊有的伐木鐵道令人發思古之幽情，山頂可眺望樂山、大霸群峰、聖稜線等。每年4月可見珍貴特有的台灣一葉蘭，加上山頂杜鵑綻放，11月可看飄落的白色木荷花鋪滿山徑。",
+    "season_id": "SN-040",
+    "peak_id": "100MPT-034"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "火炎山因地質特殊，列為自然保留地。走在步道上，可眺望大安溪谷，及幾乎垂直由礫石和砂土所組成的礫質惡地。每年4、5月可賞油桐花。",
+    "season_id": "SN-041",
+    "peak_id": "100MPT-035"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "關刀山山頂寬廣，展望普通，可順遊舊山線的勝興車站、龍騰斷橋、薑麻園休閒園區等，4、5月可賞油桐花，冬季可採草莓。",
+    "season_id": "SN-042",
+    "peak_id": "100MPT-036"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "馬拉邦山是昔日的古戰場，日治時代闢為隘勇路，步道四季各有特色，春天的桃花、夏季的綠竹、秋天的楓紅，冬日的寒梅，尤以楓紅著稱。山頂可遠眺蜿蜒群山的大安溪、大霸尖山及雪山之間的聖稜線開濶景致。",
+    "season_id": "SN-043",
+    "peak_id": "100MPT-037"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "四季皆宜，春秋氣候涼爽最適合漫步林蔭步道與觀景；清晨與黃昏時分可欣賞台灣海峽海風與落日餘暉，夏季走入樹蔭步道則相對涼爽舒適。",
+    "season_id": "SN-044",
+    "peak_id": "100MPT-038"
+  },
+  {
+    "month_start": 2,
+    "month_end": 4,
+    "flora_type": "杜鵑花",
+    "render_preset": "spring_green",
+    "description": "2~4月可賞山胡椒可賞山胡椒",
+    "season_id": "SN-045",
+    "peak_id": "100MPT-039"
+  },
+  {
+    "month_start": 3,
+    "month_end": 6,
+    "flora_type": "杜鵑花",
+    "render_preset": "spring_green",
+    "description": "3~6月台灣杜鵑、森氏杜鵑及西施花台灣杜鵑、森氏杜鵑及西施花",
+    "season_id": "SN-046",
+    "peak_id": "100MPT-039"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "聚興山位於台中市潭子區新田里龍興巷內聚興山區，為旱溪支流刀石坑溪與馬牛欄溪的分水嶺，峰頂向東可眺望新社台地及其後的遠山。步道設備完善有彩虹亭、觀景平台、六角亭、觀鷹台、許願池與許多休憩涼亭；全年適宜攀登。",
+    "season_id": "SN-047",
+    "peak_id": "100MPT-040"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "頭嵙山步道以幾乎是縱橫全山的圓木步道聞名，素有台中萬里長城之稱。山頂極佳的視野，可俯瞰台中市區、太平區、新社區、東勢區一帶。全年適宜攀登，唯須小心常有小黑蚊出沒。",
+    "season_id": "SN-048",
+    "peak_id": "100MPT-041"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "南觀音山又稱為觀音山，因山頂有座玉佛寺而得其名，巨大觀音像莊嚴肅穆，環境寧靜優雅，登上釋迦太子樓瞭望台，一望無際，可俯瞰大坑溪溪谷，晨昏運動人群熙來攘往，全年適宜攀登。",
+    "season_id": "SN-049",
+    "peak_id": "100MPT-042"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "三汀山位於台中盆地東側，為烏溪支流廍子溪、頭汴溪的分水嶺，望高寮設有瞭望台，可俯瞰頭汴坑溪、大潭仔(台灣潭)，遠可眺望台中盆地、大肚台地、鐵砧山及八卦山台地等，全年適宜攀登。",
+    "season_id": "SN-050",
+    "peak_id": "100MPT-043"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "暗影山因山型酷似火箭，又似熬酒的木桶，又名酒桶山，山頂可遠眺中部五縣市之奇峰山巒及大臺中盆地，全年適宜攀登，每年三、四月為太平枇杷節。",
+    "season_id": "SN-051",
+    "peak_id": "100MPT-044"
+  },
+  {
+    "month_start": 10,
+    "month_end": 12,
+    "flora_type": "秋芒",
+    "render_preset": "silver_grass",
+    "description": "大橫屏山山勢雄偉，似一巨大屏風，是為“大橫屏山”之由來，是水流東溪、猴洞坑溪、東汴坑溪等河川的發源地，山頂可展望九九峰、台中市街景、國道6號。全年適宜攀登，唯路況較差，芒草、刺藤多。",
+    "season_id": "SN-052",
+    "peak_id": "100MPT-045"
+  },
+  {
+    "month_start": 3,
+    "month_end": 7,
+    "flora_type": "季節生態",
+    "render_preset": "spring_green",
+    "description": "3至7月鳳梨盛產期鳳梨盛產期",
+    "season_id": "SN-053",
+    "peak_id": "100MPT-046"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "九份二山位於南投縣國姓鄉與中寮鄉交界處，是南港溪支流韭菜湖溪與貓羅溪支流平林溪的分水嶺，沿途可遠眺埔里盆地、日月潭風景區、水社大山，全年適宜攀登，尤以冬季梅花盛開更佳。",
+    "season_id": "SN-054",
+    "peak_id": "100MPT-047"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "橫山觀日平台展望極佳，可俯瞰彰化平原，天氣晴朗時能遠眺玉山群峰，每年三月春分前後，可觀賞到灰面鵟鷹遨翔天際的英姿，其餘季節也可賞鷹。",
+    "season_id": "SN-055",
+    "peak_id": "100MPT-048"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "貓囒山位於大林溪上游，在日月潭的西北方，沿途展望佳，可欣賞滿山遍谷的阿薩姆紅茶園、柳杉及日月潭全景，登頂時更可遠眺九份二山及集集大山，是觀賞日出雲海的絕佳位置，每年四、五月的夜晚可賞螢。",
+    "season_id": "SN-056",
+    "peak_id": "100MPT-049"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "集集大山位於集集、中寮、水里三個鄉鎮交界處，為集集鎮最高峰，視野遼闊，可見日月潭、濁水溪沿岸水裡、集集，最遠可眺望玉山山脈、中央山脈等名山，也是看日出的好地方，全年適宜攀登。",
+    "season_id": "SN-057",
+    "peak_id": "100MPT-050"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "松柏坑山又稱松柏嶺山，為八卦台地最末端一座突出山丘，自二水街上東望，山容龐大如臥獅，又名獅子頭山，山頂平緩，已闢為茶園；全年適宜攀登。",
+    "season_id": "SN-058",
+    "peak_id": "100MPT-051"
+  },
+  {
+    "month_start": 5,
+    "month_end": 10,
+    "flora_type": "油桐花",
+    "render_preset": "spring_green",
+    "description": "5-10月是麻竹筍生產的旺季是麻竹筍生產的旺季",
+    "season_id": "SN-059",
+    "peak_id": "100MPT-052"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "鳳凰山山勢由麒麟山方向觀看，猶如一隻展翅鳳凰，終年雲霧繚繞，是夏季避暑勝地。全年適宜攀登，安全起見最好避開雨季。",
+    "season_id": "SN-060",
+    "peak_id": "100MPT-053"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "「溪頭四珠」中排行第二，山頂腹地廣而平坦，可遠眺玉山、西巒大山、郡大山，俯瞰陳有蘭溪、東埔等，全年適宜攀登，三至四月可賞牡丹花。",
+    "season_id": "SN-061",
+    "peak_id": "100MPT-054"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "石壁山是雲林縣第一高峰，山頂為一平坦地，天氣晴朗時，可以遠眺草嶺、石壁聚落；全年適宜攀登，更是避暑勝地，但因長年雲霧籠罩，濕氣很重，夏季螞蝗甚多。",
+    "season_id": "SN-062",
+    "peak_id": "100MPT-055"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "位於雲林古坑及嘉義梅山交界處，故大尖山又稱為「雲嘉大尖山」，位於阿里山山脈西端，視野極佳，近可觀賞茶園景觀，遠可眺望玉山、台灣海峽，是觀賞日出、夕陽及雲海的好去處，全年適宜攀登。",
+    "season_id": "SN-063",
+    "peak_id": "100MPT-056"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "梨子腳山北面極為陡峭，是太平村最高峰，沿途視野遼闊，俯瞰太平老街，眺望太平山等，是有名的觀日景點，有「祝壽山觀日」的稱號，全年適宜攀登。",
+    "season_id": "SN-064",
+    "peak_id": "100MPT-057"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "獨立山海拔840公尺，氣候較嘉南平原平地涼爽宜人，沿途林蔭蔽天且具鐵道與古道人文特色，全年皆適宜攀登，春秋與晴朗晨昏尤佳。",
+    "season_id": "SN-065",
+    "peak_id": "100MPT-058"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "大塔山屬高海拔森林遊樂區山徑，氣溫較低且氣候多變，春至秋氣候較穩、適合賞林與展望，清晨與上午雲霧較少時視野最佳；全年皆可規劃，惟須注意高山保暖與防滑，並避開惡劣天候。",
+    "season_id": "SN-066",
+    "peak_id": "100MPT-059"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "大凍山海拔近兩千公尺，氣候涼爽舒適，全年皆宜攀登；清晨適合登高觀日出與雲海，春夏秋季綠意盎然，冬季則須留意高山低溫與起霧狀況。",
+    "season_id": "SN-067",
+    "peak_id": "100MPT-060"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "又名尖山、尖崠仔山，為牛稠溪與八掌溪的源頭，為阿里山山脈光崙山突出的支稜，遠望山峰，三角型的座山，非常明顯，全年適宜攀登。",
+    "season_id": "SN-068",
+    "peak_id": "100MPT-061"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "位於嘉義市蘭潭水庫旁，是阿里山山脈延往嘉南平原的最後山稜，過紅毛埤山後即是嘉南平原。蘭潭水庫舊稱紅毛埤，為荷蘭人所建，此山因而得名，全年適宜攀登。",
+    "season_id": "SN-069",
+    "peak_id": "100MPT-062"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "為台南市白河區與嘉義縣大埔鄉交界處，為台南的第一高峰，山頂瞭望台可觀賞關仔嶺溫泉區及嘉南平原，夏季須做好防曬，冬季可賞梅花。",
+    "season_id": "SN-070",
+    "peak_id": "100MPT-063"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "崁頭山海拔844公尺，步道沿途多林蔭，全年皆適宜攀登；秋冬與初春氣候涼爽宜人，適逢東山咖啡產季，夏季健行則須留意補充水分與防蚊。",
+    "season_id": "SN-071",
+    "peak_id": "100MPT-064"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "位於台灣嘉義縣大埔鄉西興村、茄苳村與臺南市南化區關山里交界處，全年適宜攀登，唯山勢陡峭險峻，須小心攀爬。",
+    "season_id": "SN-072",
+    "peak_id": "100MPT-065"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "西阿里關的四季景色為春螢、夏瀑、秋林、冬谷，回程可順登茅山南峰，登山口處還有出火奇景，以及瑞峰國小附近的千層巖瀑布獨特地形；全年適宜攀登，四、五月可賞螢火蟲。",
+    "season_id": "SN-073",
+    "peak_id": "100MPT-066"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "梅花開放時節，滿山遍野的梅花，雪白迷人，曾以「嶺梅映雪」名列新南瀛八景之一；全年適宜攀登，每年十二月至一月可賞梅，四月可賞螢火蟲。",
+    "season_id": "SN-074",
+    "peak_id": "100MPT-067"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "終年適合造訪，颱風季節須注意林道是否暢通。",
+    "season_id": "SN-075",
+    "peak_id": "100MPT-068"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "白雲山地處旗山溪與荖濃溪的分水嶺上，可俯瞰荖濃溪和六龜聚落，遠眺南橫諸峰，天氣好時能遙見北大武山；全年適宜攀登。",
+    "season_id": "SN-076",
+    "peak_id": "100MPT-069"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "烏山位在高雄市和台南市的交界，烏山步道為日據時代防火線，是南台灣著名的中海拔縱走健行線；全年適宜攀登，夏季縱走需補充水份和防曬。",
+    "season_id": "SN-077",
+    "peak_id": "100MPT-070"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "位於高雄市茂林區北境，途可見駁坎及駐在所遺跡，往北能遠眺森山、御油山和森山氣象站等地；全年適宜攀登，唯夏季螞蝗超多。",
+    "season_id": "SN-078",
+    "peak_id": "100MPT-071"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "旗尾山山勢直立挺拔，山頂的旗尾山祠，有360度的展望景觀，可遠眺南大武山、北大武山、霧頭山、大母母山、大小岡山等，是「高雄市十大名山」；全年適宜攀登。",
+    "season_id": "SN-079",
+    "peak_id": "100MPT-072"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "尾寮山海拔1427公尺，全年皆可攀登，惟路線爬升落差大、體能消耗高，建議選擇秋冬季或清晨涼爽時段起登，夏季須特別注意防曬、補水與防範午後雷雨。",
+    "season_id": "SN-080",
+    "peak_id": "100MPT-073"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "大崗山為高雄十大名山之一，大崗山風景區分為前山與後山，前山稱宗教區，後山為生態區，是觀賞夕照、夜景、石灰岩地質與校外教學的好去處；全年適宜攀登。",
+    "season_id": "SN-081",
+    "peak_id": "100MPT-074"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "大社觀音山，因主峰形似觀音端坐、諸峰拱峙而得名，為高雄十大名山之一，岩層質感柔細，適合赤足登山。登高可遠眺高雄港及安平港；全年均適宜攀登。",
+    "season_id": "SN-082",
+    "peak_id": "100MPT-075"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "笠頂山雖非高峻大山，但雲霧繚繞時亦有高山氣勢，置身其間，如入仙境，美景令人沉醉，是屏東地區假日登山人數最多的山岳之一；全年適宜攀登。",
+    "season_id": "SN-083",
+    "peak_id": "100MPT-076"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "壽山全年皆可攀登，秋末至春季氣候較為涼爽舒適，清晨與傍晚視野與海景尤佳；夏季氣溫較高且午後易有陣雨，建議提早出發並做好防曬補水。",
+    "season_id": "SN-084",
+    "peak_id": "100MPT-077"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "棚集山是林邊溪支流來義溪與尖刀尾溪的分水嶺，最大特色是涼棚特別多，為屏東三大名山之一。山頂腹地廣闊，可從林間眺望久集山北稜，全年適宜攀登。",
+    "season_id": "SN-085",
+    "peak_id": "100MPT-078"
+  },
+  {
+    "month_start": 11,
+    "month_end": 12,
+    "flora_type": "楓紅",
+    "render_preset": "cherry_maple",
+    "description": "又名女乃山，位於屏東縣獅子鄉雙流國家森林遊樂區附近，山頂可俯瞰楓港溪出海口，建議春、冬季攀登較適宜，雨季造訪需注意螞蝗、硬蜱及蛇類出沒。",
+    "season_id": "SN-086",
+    "peak_id": "100MPT-079"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "里龍山海拔1062公尺，建議秋末至春季（約10月至翌年4月）氣候較涼爽乾燥時攀登最為舒適；夏季高溫潮濕且午後易有雷雨，雨季則須留意溪谷與山徑濕滑及山蛭出沒。",
+    "season_id": "SN-087",
+    "peak_id": "100MPT-080"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "終年適合造訪，但南台灣夏季酷熱難當，午後易有雷陣雨，以晨昏較適合。",
+    "season_id": "SN-088",
+    "peak_id": "100MPT-081"
+  },
+  {
+    "month_start": 10,
+    "month_end": 12,
+    "flora_type": "秋芒",
+    "render_preset": "silver_grass",
+    "description": "灣坑頭山是雪山山脈起點最高的一座山峰，可俯瞰太平洋，眺望龜山島，全程無遮蔭，在秋風涼爽季節來走最適宜，順可賞芒。",
+    "season_id": "SN-089",
+    "peak_id": "100MPT-082"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "三角崙山是宜蘭與新北界線；三角崙山與鶯子嶺山、烘爐地山、大礁溪山及阿玉山並列為蘭陽五大名山；全年適宜攀登，唯雨天較難走。",
+    "season_id": "SN-090",
+    "peak_id": "100MPT-083"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "鵲子山海拔679公尺，全年皆適宜攀登，秋冬季東北季風吹拂時氣候涼爽且芒花盛開；雨後或起霧時部分陡坡與草坡較為濕滑，建議選擇晴朗天氣前往。",
+    "season_id": "SN-091",
+    "peak_id": "100MPT-084"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "三星山位於太平山森林遊樂區內，蘭陽溪支流田古爾溪發源於此，登山可順遊翠峰湖及太平山森林遊樂區內步道健行；全年均適宜攀登。",
+    "season_id": "SN-092",
+    "peak_id": "100MPT-085"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "終年適合造訪，是夏季避暑聖地，但西部自合歡山下大禹嶺，需注意隆冬積雪管制。",
+    "season_id": "SN-093",
+    "peak_id": "100MPT-086"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "攀登立霧山，由於交通及停車非常方便，加之景觀優美自然，濃厚的人文歷史，四時皆宜。大同大禮部落均有族民居住，步道維護良好，惟前段山路較陡，行進中仍應注意安全。",
+    "season_id": "SN-094",
+    "peak_id": "100MPT-087"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "初音山視野無礙，是俯瞰花蓮、吉安，遠眺太平洋、海岸山脈、花東縱谷等絕佳觀景地點。山勢緩和，適合親子健行，四時皆宜。",
+    "season_id": "SN-095",
+    "peak_id": "100MPT-088"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "鯉魚山海拔601公尺，氣候溫暖舒適，全年四季皆適宜攀登；春末夏初夜晚鯉魚潭周邊可賞螢火蟲，秋冬季氣候涼爽且視野最為通透。",
+    "season_id": "SN-096",
+    "peak_id": "100MPT-089"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "月眉山海拔614公尺，沿途多濃密樹蔭，全年皆適宜攀登；秋冬季氣候涼爽乾燥最適合健行，夏季須注意防蚊蟲與補充水分，並避開颱風及豪雨期間。",
+    "season_id": "SN-097",
+    "peak_id": "100MPT-090"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "林務局新闢八里灣步道後，原登山路徑幾盡荒蕪，但新建步道每於雨後(如春雨、梅雨、颱風等)山徑則陷泥濘不良於行，因此以秋、冬兩季枯水期較宜攀登。",
+    "season_id": "SN-098",
+    "peak_id": "100MPT-091"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "萬人山海拔886公尺，建議秋冬季至初春氣候涼爽乾燥時攀登最為舒適；夏季高溫潮濕且山徑易有蚊蟲、螞蝗與午後雷雨，行前須做好防蟲、防滑與補水準備。",
+    "season_id": "SN-099",
+    "peak_id": "100MPT-092"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "都蘭山全年皆可攀登，秋末至春季（約10月至翌年4月）氣候較為涼爽乾燥、視野最為清透；夏季氣溫較高且午後易有陣雨，建議提早出發並做好防曬補水，並避開颱風豪雨期間。",
+    "season_id": "SN-100",
+    "peak_id": "100MPT-093"
+  },
+  {
+    "month_start": 1,
+    "month_end": 4,
+    "flora_type": "櫻花/花季",
+    "render_preset": "cherry_maple",
+    "description": "太麻里山全年皆可造訪，夏末秋初為金針花季人潮最盛，清晨適合登高迎日出；山區早晚溫差較大且易起霧，建議攜帶保暖外套與防滑鞋具，並留意山區道路行車安全。",
+    "season_id": "SN-101",
+    "peak_id": "100MPT-094"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "加奈美山位於南臺灣南迴地區，建議秋末至春季（約10月至翌年4月）氣候較涼爽乾燥時攀登最為適宜；夏季高溫潮濕且山林蚊蟲、螞蝗與蛇類較多，午後亦易有陣雨，須做好充足防護與補水。",
+    "season_id": "SN-102",
+    "peak_id": "100MPT-095"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "巴塱衛山海拔325公尺，全年皆可攀登，秋末至春季氣候涼爽且海天視野最為清晰；夏季氣溫較高且沿途部分路段日照較強，建議選擇清晨或傍晚時段起登並做好防曬補水。",
+    "season_id": "SN-103",
+    "peak_id": "100MPT-096"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "紅頭山全年皆可攀登，惟蘭嶼氣候多變、海風強勁且午後或雨季易有陣雨，建議選擇天候穩定時段並提早出發；夏季氣溫高且濕度大，須做好防曬、防蚊蟲與充足水分補給，並避開颱風與惡劣海象。",
+    "season_id": "SN-104",
+    "peak_id": "100MPT-097"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "雲台山海拔248公尺，全年皆可造訪，惟馬祖春末夏初（約3月至6月）多濃霧與潮濕天氣，秋冬季東北季風較強但視野往往更為清透；請依天候與航班海象安排行程，並注意防風與路面濕滑。",
+    "season_id": "SN-105",
+    "peak_id": "100MPT-098"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "太武山海拔253公尺，全年四季皆適宜攀登，秋冬季氣候涼爽宜人，春季與初夏則需留意金門霧季與潮濕天氣；夏季日照較強，建議做好防曬與水分補給。",
+    "season_id": "SN-106",
+    "peak_id": "100MPT-099"
+  },
+  {
+    "month_start": 1,
+    "month_end": 12,
+    "flora_type": "四季皆宜",
+    "render_preset": "spring_green",
+    "description": "蛇頭山全年皆可造訪，秋末至春季東北季風較強，海邊風勢大須注意防風保暖；夏季氣溫高且海濱日照強烈，建議選擇清晨或傍晚時段前往並做好防曬、補水與防風準備。",
+    "season_id": "SN-107",
+    "peak_id": "100MPT-100"
+  }
+]
